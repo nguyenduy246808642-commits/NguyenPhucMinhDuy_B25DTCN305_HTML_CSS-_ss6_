@@ -1,0 +1,87 @@
+body {
+    background-color: #f0f9ff;
+}
+
+.service-list{
+    text-align: center;
+}
+
+.service-list h1{
+     background-color: #ccfbf1;
+    color:#197f7d;
+}
+
+.link {
+    background-color: #d3e9f8;
+}
+
+.link a {
+    text-decoration: none;
+    margin:0 5px;
+    color: #1971ab;
+    font-weight: bold;
+}
+
+.link a:hover {
+    color: white;
+    background-color: #0284c7;
+}
+
+.white-space {
+  width: 100%;
+  height: 15px;           
+  background-color: #fff; 
+}
+
+.form{
+    text-align: center;
+}
+
+.form-group label{
+    color:#134e4a;
+    font-weight: bold;
+    display: block;
+}
+
+.form-group{
+    margin-bottom: 25px;  /* khoảng cách giữa các dòng */
+}
+
+.form-group1{
+    margin-top: 15px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    background-color: #ecfeff;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    padding: 5px 15px 0 0;
+}
+
+.footer{
+    text-align: center;
+    background-color:#0f766e ;
+    color:white;
+}
+
+.footer p{
+    margin: 2px 0;
+}
+
+button{
+    background-color: #0ea5a4;
+    color:white;
+    margin-bottom: 15px;
+}
+
+.div{
+    background-color: white;
+}
+
+
+

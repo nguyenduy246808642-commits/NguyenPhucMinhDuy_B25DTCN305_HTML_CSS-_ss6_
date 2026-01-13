@@ -1,0 +1,67 @@
+.service-list {
+    text-align: center;
+}
+
+.service-list h1 {
+    background-color: #ccfbf1;
+    color:#197f7d;
+}
+
+.link {
+    background-color: #d3e9f8;
+}
+
+.link a {
+    text-decoration: none;
+    margin:0 5px;
+    color: #1971ab;
+    font-weight: bold;
+}
+
+.link a:hover {
+    color: white;
+    background-color: #0284c7;
+}
+
+.service-table {
+    width: 100%;
+    border-collapse: collapse;      /* gộp đường viền */
+    font-size: 16px;
+    margin:25px 0 ;
+}
+
+.service-table th {
+    border: 1px solid #94a3b8;
+    padding:20px;
+}
+
+.service-table td {
+    border: 1px solid #94a3b8;       
+    padding: 20px;                   
+    text-align: left;
+}
+
+.service-table th {
+    background-color: #bae6fd;
+    color: #0e5f8b;
+}
+
+
+.name {
+    background-color: #bae6fd;
+    color:#0e5f8b;
+}
+
+.content tr:hover {
+    background-color: #e0f2fe;
+}
+
+.footer {
+    text-align: center;
+    background-color:#0f766e ;
+    color:white;
+}
+
+.footer p {
+    margin: 2px 0;
+}
